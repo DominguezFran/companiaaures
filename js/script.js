@@ -115,3 +115,57 @@ const sections = document.querySelectorAll('section');
             } 
         });
     }
+
+    // =========================================
+    // FORMULARIO DE CONTACTO (AJAX)
+    // =========================================
+    
+    const contactForm = document.getElementById("contact-form");
+    const successMessage = document.getElementById("success-message");
+    const resetBtn = document.getElementById("reset-btn");
+    const formStatus = document.getElementById("form-status");
+
+    if (contactForm) {
+        contactForm.addEventListener("submit", async function(event) {
+            event.preventDefault(); // 1. Evita que la página se recargue
+            
+            const data = new FormData(event.target);
+            
+            // 2. Envío asíncrono a Formspree
+            fetch(event.target.action, {
+                method: contactForm.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    // 3. SI FUE EXITOSO: Ocultar form, mostrar mensaje
+                    contactForm.style.display = "none";
+                    successMessage.style.display = "block";
+                    contactForm.reset(); // Limpia los campos
+                } else {
+                    // Si hubo error en Formspree
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            formStatus.textContent = data["errors"].map(error => error["message"]).join(", ");
+                        } else {
+                            formStatus.textContent = "Hubo un error al enviar el formulario.";
+                        }
+                        formStatus.style.display = "block";
+                    });
+                }
+            }).catch(error => {
+                // Si hubo error de red
+                formStatus.textContent = "Hubo un problema de conexión.";
+                formStatus.style.display = "block";
+            });
+        });
+
+        // 4. BOTÓN "ENVIAR NUEVO MENSAJE"
+        resetBtn.addEventListener("click", () => {
+            successMessage.style.display = "none";
+            contactForm.style.display = "grid"; // O 'block'/'flex' según tu CSS original, 'grid' es lo que usas en .form-grid
+            formStatus.style.display = "none";
+        });
+    }
