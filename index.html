@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compañía Áurea - Espectáculos de Tango Argentino.">
+    <title>Compañía Aúrea</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-blanco.png">
+    <link rel="apple-touch-icon" href="assets/img/logo-blanco.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#inicio" class="logo">
+                <img src="assets/img/logo-blanco.png" alt="Logo" class="logo-icono">
+                
+                <img src="assets/img/aurea-texto.png" alt="Texto" class="logo-texto">
+            </a>
+            
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#quienes-somos" class="nav-link">La Compañía</a></li>
+                    <li><a href="#en-escena" class="nav-link">En Escena</a></li>
+                    <li><a href="#calendario" class="nav-link">Calendario</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Compañía Áurea</h1>
+                    <p class="tagline">Compañía de tango independiente.</p>
+                    <a href="#calendario" class="btn btn-primary">Ver Funciones</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="quienes-somos" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Nuestra Esencia</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>En <strong>Compañía Áurea</strong>, el tango no es solo una danza...</p>
+                        <p>Fundada bajo la premisa de la elegancia absoluta...</p>
+                        
+                        <div class="directors-signature">
+                            <span class="role">Dirección General</span>
+                            <h3 class="names">Pablo Luque & Lucia Aspiroz Larrosa</h3>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="golden-frame">
+                            <img src="assets/img/polaco-2.JPG" alt="Banner quienes somos" class="about-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="banner-separator"></div>
+
+        <section id="en-escena" class="section-padding bg-darker">
+            <div class="container">
+                <h2 class="section-title">En Escena</h2>
+                <p class="section-intro">
+                    La pasión del tango capturada en movimiento. Fragmentos seleccionados de nuestras presentaciones más aclamadas.
+                </p>
+
+                <div class="video-grid">
+                    
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/aqz-KE-bpKQ" 
+                                title="German Cornejo's Tango Fire" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen 
+                                loading="lazy">
+                            </iframe>    
+                        </div>
+                        <div class="video-info">
+                            <h3>La casa natal</h3>
+                            <p>Agregar descripcion</p>
+                        </div>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/aqz-KE-bpKQ" 
+                                title="Video de muestra" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>El patio de Regina</h3>
+                            <p>Agregar descripcion</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="history-link-container">
+                    <div class="history-box">
+                        <h4>Explorar Repertorio Completo</h4> 
+                        
+                        <p>
+                            Sumérgete en nuestro archivo audiovisual extendido. Descubre más presentaciones, galerías fotográficas y el recorrido histórico que ha definido nuestra identidad.
+                        </p>
+                        
+                        <a href="trayectoria.html" class="btn btn-outline">Ver Más Obras</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+                
+        <div class="banner-separator"></div>
+
+        <section id="calendario" class="section-padding bg-darker">
+            <div class="container">
+                <h2 class="section-title">Próximas Fechas</h2>
+                <div class="calendar-list">
+                    
+                    <article class="event-card">
+                        <div class="event-date">
+                            <span class="day">15</span>
+                            <span class="month">OCT</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>"El Polaco: casi cien"</h3>
+                            <p>Galpón artístico de caballito, CABA</p>
+                            <time datetime="2024-10-15T20:00">20:00 HS</time>
+                        </div>
+                        <a href="#" class="btn btn-outline">Más información</a>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-date">
+                            <span class="day">22</span>
+                            <span class="month">NOV</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>"Cuotas de amor"</h3>
+                            <p>Hasta Trilce, CABA</p>
+                            <time datetime="2024-11-22T22:00">22:00 HS</time>
+                        </div>
+                        <a href="#" class="btn btn-outline">Más información</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-padding">
+            <div class="container contact-wrapper">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="contact-intro">Contrataciones disponibles para shows y eventos privados.</p>
+                
+                <form id="contact-form" class="form-grid">
+                    <div class="form-group">
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 Compañía Áurea. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

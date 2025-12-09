@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trayectoria | Compañía Áurea</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-blanco.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <nav id="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="index.html#quienes-somos" class="nav-link">La Compañía</a></li>
+            
+            <li><a href="#" class="nav-link active">Trayectoria</a></li>
+            
+            <li><a href="index.html#calendario" class="nav-link">Calendario</a></li>
+            <li><a href="index.html#contacto" class="nav-link">Contacto</a></li>
+    </ul>
+    </nav>
+
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#inicio" class="logo">
+                <img src="assets/img/logo-blanco.png" alt="Logo" class="logo-icono">
+                
+                <img src="assets/img/aurea-texto.png" alt="Texto" class="logo-texto">
+            </a>
+            
+            <nav id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Volver al Inicio</a></li>
+                    <li><a href="index.html#contacto" class="nav-link btn-outline" style="padding: 5px 15px;">Contratar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 80px;">
+        
+        <section class="section-padding" style="padding-bottom: 20px; text-align: center;">
+            <div class="container">
+                <h1>Nuestro Legado</h1>
+                <p class="tagline">Arte, imagen y memoria.</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="obras">Obras y Videos</button>
+                <button class="tab-btn" data-tab="cronologia">Cronología Artística</button>
+            </div>
+        </div>
+
+        <section id="tab-obras" class="tab-content active section-padding bg-darker">
+            <div class="container video-collection">
+                
+                <article class="masterpiece-card">
+                    <div class="masterpiece-header">
+                        <h2>"La casa natal" - 2021</h2>
+                        <p class="masterpiece-desc">
+                            Agregar descripcion que me pase pablo/lu
+                        </p>
+                    </div>
+
+                    <div class="masterpiece-video">
+                        <iframe 
+                            src="https://www.youtube.com/embed/aqz-KE-bpKQ" 
+                            title="German Cornejo's Tango Fire" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+
+                    <div class="credits-accordion">
+                        
+                        <button class="credits-toggle">
+                            <span class="toggle-text">Ver Ficha Técnica y Elenco</span>
+                            <span class="toggle-icon"></span>
+                        </button>
+
+                        <div class="credits-dropdown">
+                            <div class="credits-inner">
+                                
+                                <div class="credit-group">
+                                    <h5>Bailarines</h5>
+                                    <ul class="credit-list-grid">
+                                        <li>Cintia Di Bari</li>
+                                        <li>Florencia Rosales</li>
+                                        <li>Gabriel Colman</li>
+                                        <li>Leandro Gauna</li>
+                                        <li>Lucila Prego Coultas</li>
+                                        <li>Macarena Perez</li>
+                                        <li>Marcos Frangoudis Teruel</li>
+                                        <li>Matías Sotto</li>
+                                        <li>Melisa Parra</li>
+                                        <li>Pablo Luque</li>
+                                        <li>Tristán Gacón</li>
+                                        <li>Valeria Pivetta</li>
+                                    </ul>
+                                </div>
+
+                                <div class="credits-divider"></div>
+
+                                <div class="credit-group">
+                                    <h5>Idea y Realización General</h5>
+                                    <p>Lucía Aspiroz Larrosa</p>
+                                </div>
+
+                                <div class="credit-group">
+                                    <h5>Dirección General</h5>
+                                    <p>Pablo Luque</p>
+                                </div>
+
+                                <div class="credit-group">
+                                    <h5>Temas Musicales</h5>
+                                    <ul class="credit-list-simple">
+                                        <li>
+                                            <strong>"Nada"</strong> (C. Di Sarli, A. Podesta) <br> 
+                                            <span class="sub-credit">Coreografía: Cinthia Díaz</span>
+                                        </li>
+                                        <li>
+                                            <strong>"Sineterra"</strong> (Ariele e Calibano) <br> 
+                                            <span class="sub-credit">Coreografía: Lucía Aspiroz Larrosa</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="credits-divider"></div>
+
+                                <div class="credit-group grid-2-cols">
+                                    <div>
+                                        <h5>Cámaras</h5>
+                                        <ul class="credit-list-simple">
+                                            <li>Ulises Benitez</li>
+                                            <li>Gastón Peralta</li>
+                                            <li>Ángel Ruiz Fragola</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h5>Edición</h5>
+                                        <p>Pablo Luque</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="masterpiece-card">
+                    <div class="masterpiece-header">
+                        <h2>"El patio de Regina" - 2021</h2>
+                        <p class="masterpiece-desc">
+                            Agregar descripcion que me pase pablo/lu
+                        </p>
+                    </div>
+
+                    <div class="masterpiece-video">
+                        <iframe 
+                            src="https://www.youtube.com/embed/aqz-KE-bpKQ" 
+                            title="German Cornejo's Tango Fire" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen 
+                            loading="lazy">
+                        </iframe> 
+                    </div>
+
+                    <div class="credits-accordion">
+                        
+                        <button class="credits-toggle">
+                            <span class="toggle-text">Ver Ficha Técnica y Elenco</span>
+                            <span class="toggle-icon"></span>
+                        </button>
+
+                        <div class="credits-dropdown">
+                            <div class="credits-inner">
+                                
+                                <div class="credit-group">
+                                    <h5>Bailarines</h5>
+                                    <ul class="credit-list-grid">
+                                        <li>Cintia Di Bari</li>
+                                        <li>Florencia Rosales</li>
+                                        <li>Gabriel Colman</li>
+                                        <li>Leandro Gauna</li>
+                                        <li>Lucila Prego Coultas</li>
+                                        <li>Macarena Perez</li>
+                                        <li>Marcos Frangoudis Teruel</li>
+                                        <li>Matías Sotto</li>
+                                        <li>Melisa Parra</li>
+                                        <li>Pablo Luque</li>
+                                        <li>Tristán Gacón</li>
+                                        <li>Valeria Pivetta</li>
+                                    </ul>
+                                </div>
+
+                                <div class="credits-divider"></div>
+
+                                <div class="credit-group">
+                                    <h5>Idea y Realización General</h5>
+                                    <p>Lucía Aspiroz Larrosa</p>
+                                </div>
+
+                                <div class="credit-group">
+                                    <h5>Dirección General</h5>
+                                    <p>Pablo Luque</p>
+                                </div>
+
+                                <div class="credit-group">
+                                    <h5>Temas Musicales</h5>
+                                    <ul class="credit-list-simple">
+                                        <li>
+                                            <strong>"Nada"</strong> (C. Di Sarli, A. Podesta) <br> 
+                                            <span class="sub-credit">Coreografía: Cinthia Díaz</span>
+                                        </li>
+                                        <li>
+                                            <strong>"Sineterra"</strong> (Ariele e Calibano) <br> 
+                                            <span class="sub-credit">Coreografía: Lucía Aspiroz Larrosa</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="credits-divider"></div>
+
+                                <div class="credit-group grid-2-cols">
+                                    <div>
+                                        <h5>Cámaras</h5>
+                                        <ul class="credit-list-simple">
+                                            <li>Ulises Benitez</li>
+                                            <li>Gastón Peralta</li>
+                                            <li>Ángel Ruiz Fragola</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h5>Edición</h5>
+                                        <p>Pablo Luque</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </article>
+
+                </div>
+        </section>
+
+        <section id="tab-cronologia" class="tab-content timeline-section section-padding">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <span class="timeline-year">2023</span>
+                    <h3>Ecos del Plata</h3>
+                    <p class="location">Teatro San Martín</p>
+                    <p class="description">Estreno nacional a sala llena.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <span class="timeline-year">2021</span>
+                    <h3>Gira Europa</h3>
+                    <p class="location">Francia & España</p>
+                    <p class="description">Presentación en festivales internacionales.</p>
+                </div>
+            </div>
+            
+            </section>
+
+    </main>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px; border-top: 1px solid #333; color: #666;">
+            <p>&copy; 2024 Compañía Áurea.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
