@@ -169,3 +169,44 @@ const sections = document.querySelectorAll('section');
             formStatus.style.display = "none";
         });
     }
+
+    // =========================================
+    // TRANSICIÓN SUAVE ENTRE PÁGINAS
+    // =========================================
+
+    const transitionEl = document.querySelector('.page-transition');
+    const anchors = document.querySelectorAll('a');
+
+    // 1. AL CARGAR LA PÁGINA: Quitar la cortina (Fade In)
+    setTimeout(() => {
+        if (transitionEl) {
+            transitionEl.classList.add('reveal');
+        }
+    }, 100); // Pequeño retraso para asegurar que el navegador renderizó
+
+    // 2. AL HACER CLIC EN ENLACES: Poner la cortina (Fade Out)
+    anchors.forEach(anchor => {
+        anchor.addEventListener('click', e => {
+            const targetUrl = anchor.href;
+            
+            // Verificamos si es un enlace interno (misma web) y que no sea solo un ancla (#)
+            // (Si es un ancla como #contacto, no queremos transición, solo scroll)
+            const isInternal = targetUrl.includes(window.location.hostname) || targetUrl.startsWith('/');
+            const isAnchor = targetUrl.includes('#') && targetUrl.split('#')[0] === window.location.href.split('#')[0];
+            const isTargetBlank = anchor.target === '_blank';
+
+            // Si es enlace a otra página interna y no abre pestaña nueva...
+            if (isInternal && !isAnchor && !isTargetBlank) {
+                e.preventDefault(); // 1. Frenamos el cambio de página brusco
+                
+                if (transitionEl) {
+                    transitionEl.classList.remove('reveal'); // 2. Ponemos la cortina negra
+                }
+
+                // 3. Esperamos 500ms (lo que dura la animación CSS) y cambiamos
+                setTimeout(() => {
+                    window.location.href = targetUrl;
+                }, 500);
+            }
+        });
+    });
